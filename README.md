@@ -1,4 +1,4 @@
-<img alt="Costprint Logo" height="48" src="/assets/logo.svg">
+<img alt="Costprint Logo" height="48" src="https://raw.githubusercontent.com/costprint/.github/main/assets/logo.svg">
 
 **Every cost of running your company, in one place.**
 
